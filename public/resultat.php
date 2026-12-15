@@ -1,8 +1,9 @@
 <?php
-require_once __DIR__ . '/../src/calcul.php';
+require_once __DIR__ . '/../src/Remise.php';
 
 $nombre = (float) ($_POST['nombre'] ?? 0);
-$resultat = pourcentage10($nombre)
+$remise = new Remise();
+$resultat = $remise->calcul($nombre);
 ?>
 <!DOCTYPE html>
 <html lang="fr">

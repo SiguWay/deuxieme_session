@@ -18,3 +18,11 @@ git push -u origin master
 4)
 git switch master
 git branch uc-formulaire
+git switch uc-formulaire
+git add .
+git commit -m ""
+git push -u origin uc-formulaire
+
+5)
+git switch uc-formulaire
+git branch uc-calcul
