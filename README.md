@@ -65,7 +65,7 @@ jobs:
       - run: ./vendor/bin/phpunit test
 
 ```
-* Creation à la racine le fichier `.gitinore`
+* Creation à la racine le fichier `.gitignore`
 ```bash
 /vendor/
 .phpunit.result.cache
