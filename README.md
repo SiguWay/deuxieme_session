@@ -30,3 +30,5 @@ git switch uc-calcul
 git add .
 git commit -m ""
 git push -u origin uc-calcul
+Pull request img/compare_pull.png
+Creation du pull requests img/create_pull.png
