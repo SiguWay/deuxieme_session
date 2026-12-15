@@ -1,7 +1,7 @@
 **Nom:** LAMBERT  
 **Prenom:** Simon
 
-## 1) J'ai créer le repo sur github
+## 1) J'ai crée le repo sur github
 ![creation_repo](img/creation_repo.png)
 
 ## 2)
