@@ -26,3 +26,7 @@ git push -u origin uc-formulaire
 5)
 git switch uc-formulaire
 git branch uc-calcul
+git switch uc-calcul
+git add .
+git commit -m ""
+git push -u origin uc-calcul
