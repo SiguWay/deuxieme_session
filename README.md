@@ -79,7 +79,6 @@ git add .
 git commit -m ""
 git push -u origin uc-formulaire
 
-
+```
 test github actions  
 ![test_actions](img/test_actions.png)
-```
