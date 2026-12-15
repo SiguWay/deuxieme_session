@@ -47,6 +47,24 @@ Creation du pull requests
 
 ## 6)
 * Creation à la racine les dossiers `.github/workflows/test.yml`
+```bash
+name: Tests Unitaires
+
+on:
+  push:
+    branches:
+      - uc-formulaire
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - run: composer install --no-interaction
+      - run: ./vendor/bin/phpunit test
+
+```
 * Creation à la racine le fichier `.gitinore`
 ```bash
 /vendor/
