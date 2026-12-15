@@ -48,6 +48,11 @@ Creation du pull requests
 ## 6)
 * Creation à la racine les dossiers `.github/workflows/test.yml`
 * Creation à la racine le fichier `.gitinore`
+```bash
+/vendor/
+.phpunit.result.cache
+
+```
 * Initialisation de composer à la racine pour installer PHPUnit `composer require --dev phpunit/phpunit`
 
 ```bash
