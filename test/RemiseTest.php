@@ -9,4 +9,5 @@ class RemiseTest extends TestCase{
         $remise = new Remise();
         $this->assertEquals(10, $remise->calcul(100));
         $this->assertEquals(0, $remise->calcul(0));
+    }
 }
