@@ -10,3 +10,11 @@ git config  user.email "lambertsimon26032007@gmail.com"
 git remote add origin "url du depot"
 
 3)
+git add .
+git commit -m "premier commit"
+git branch --> renvoie * master
+git push -u origin master
+
+4)
+git switch master
+git branch uc-formulaire
