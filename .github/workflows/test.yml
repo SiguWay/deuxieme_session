@@ -1,0 +1,15 @@
+name: Tests Unitaires
+
+on:
+  push:
+    branches:
+      - uc-formulaire
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - run: composer install --no-interaction
+      - run: ./vendor/bin/phpunit test

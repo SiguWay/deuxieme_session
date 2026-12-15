@@ -32,3 +32,8 @@ git commit -m ""
 git push -u origin uc-calcul
 Pull request img/compare_pull.png
 Creation du pull requests img/create_pull.png
+
+6)
+Creation à la racine les dossiers .github/workflows/test.yml
+Creation à la racine le fichier ".gitinore"
+Initialisation de composer à la racine pour installer PHPUnit "composer require --dev phpunit/phpunit"
